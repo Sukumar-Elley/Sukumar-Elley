@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Root deployments serve the artwork, app and calendar under docs/. -->
+  <base href="../docs/metro/">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d20">
+  <title>The 23:59 Local · Sukumar Elley's contribution ride</title>
+  <meta name="description" content="Take the Hyderabad metro through Sukumar Elley’s public GitHub contributions. Click the moon to start the train.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Ccircle cx='22' cy='22' r='20' fill='%23fff0be'/%3E%3Cpath d='M17 12L32 22L17 32Z' fill='%23282449'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./metro.css">
+  <script defer src="./ride.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="identity">
+        <svg width="40" height="40" aria-hidden="true" viewBox="0 0 36 36">
+          <path d="M10 25L5 34M26 25L31 34M8 31H28" fill="none" stroke="#8195bc" stroke-width="2.2"/>
+          <rect fill="#90e8f1" x="5" y="2" width="26" height="25" rx="6"/>
+          <path fill="#102038" d="M8 8H28V17H8ZM14 4H22V6H14Z"/>
+          <path stroke="#90e8f1" stroke-width="2" d="M18 7V18"/>
+          <path stroke="#f57867" stroke-width="3" d="M5 20H31"/>
+          <path stroke="#0c1b36" stroke-width="2" d="M9 24H13M23 24H27"/>
+        </svg>
+        <h1>The 23:59 Local <span>SE-221 · Hyderabad</span></h1>
+      </div>
+      <a class="profile" href="https://github.com/Sukumar-Elley/#a-year-in-221-lights">Sukumar Elley <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section aria-label="GitHub contribution history" id="player">
+      <div class="board">
+        <div class="stats" role="status" aria-atomic="true">
+          <strong id="year">2026</strong>
+          <span class="count"><b id="total">221</b> <span id="units">contributions</span></span>
+        </div>
+        <p id="legend">1 window = 1 contribution</p>
+      </div>
+
+      <div class="panorama">
+        <div id="scene" aria-hidden="true"><img src="./city.svg" alt=""></div>
+        <button type="button" id="moon" disabled aria-label="Start train" title="Start train">
+          <svg viewBox="0 0 66 66" aria-hidden="true">
+            <path class="play" d="M24 19L46 33L24 47Z"/>
+            <path class="pause" d="M22 21H28V45H22ZM38 21H44V45H38Z"/>
+            <path class="again" fill="none" stroke-width="4" stroke-linecap="round" d="M20 29A14 14 0 1 1 21 41M19 19V30H30"/>
+          </svg>
+        </button>
+      </div>
+      <ul id="months" aria-label="Monthly contributions"></ul>
+
+      <div class="controls">
+        <button id="toggle" type="button" disabled>
+          <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true">
+            <path class="play" d="M4 2L18 10L4 18Z"/>
+            <path class="pause" d="M3 2H8V18H3ZM12 2H17V18H12Z"/>
+            <path class="again" fill="none" stroke="currentColor" stroke-width="2.4" d="M3 8A7.2 7.2 0 1 1 4 14M2 2V9H9"/>
+          </svg>
+          <span id="action">Play</span>
+        </button>
+        <div id="line" role="group" aria-label="Jump to a year">
+          <div class="rail"><div id="progress"></div></div>
+          <div id="stops"></div>
+        </div>
+        <button id="restart" type="button" aria-label="Restart ride" title="Restart ride" disabled>
+          <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+            <path d="M3 10A9 9 0 1 1 4 17M3 3V10H10" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+    <footer>
+      <span id="hint">Select the moon to start the train.</span>
+      <a id="calendar" href="https://github.com/Sukumar-Elley/Sukumar-Elley/blob/main/docs/contributions.json">Calendar data ↗</a>
+    </footer>
+    <noscript>Turn on JavaScript to play the ride. The cover shows 221 contributions in 2026.</noscript>
+  </main>
+</body>
+</html>

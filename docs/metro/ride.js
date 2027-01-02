@@ -12,7 +12,7 @@ const archive = [
    revision: '44611498a70409bdbc8619e9ca3f468370cf1d0d'}
 ];
 const fallback = [
-  {date:'2027-01-01', count:0}, {date:'2027-01-02', count:0}
+  {date:'2027-01-01', count:0}, {date:'2027-01-02', count:6}
 ];
 const monthNames = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const get = id => document.getElementById(id);
@@ -34,7 +34,7 @@ function calendarYears(rows) {
     const m = Number(date.slice(5,7)) - 1;
     if (!years.has(year)) {
       years.set(year, {year, first:date, last:date, months:Array(12).fill(null),
-        revision:rows === fallback ? '3c4bbae8800a626f2bf7d6e7f9cc5b8122272283' : 'main'});
+        revision:rows === fallback ? '2a6fcf8fad06d1a58c1cba7289d212f1a61c8a4e' : 'main'});
     }
     const record = years.get(year);
     record.months[m] = (record.months[m] || 0) + daily.get(date);

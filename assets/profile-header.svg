@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="208" viewBox="0 0 1080 208" role="img" aria-labelledby="name subtitle">
+  <title id="name">Sukumar Elley</title>
+  <desc id="subtitle">Data engineering and machine learning</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".18">
+      <stop stop-color="#0a182a"/>
+      <stop offset="1" stop-color="#103348"/>
+    </linearGradient>
+    <linearGradient id="threads">
+      <stop offset=".21" stop-color="#439dc1" stop-opacity="0"/>
+      <stop offset=".38" stop-color="#43add3" stop-opacity=".28"/>
+      <stop offset=".64" stop-color="#63f2da" stop-opacity=".93"/>
+      <stop offset="1" stop-color="#78dffd" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="trace">
+      <stop stop-color="#68ead7" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#68ead7"/>
+      <stop offset="1" stop-color="#caf7e5"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.35" fill="#a3e7ef" opacity=".19"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1080" height="208" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1080" height="208" fill="url(#ink)"/>
+    <rect x="566" width="514" height="208" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#threads)" stroke-width="1.45">
+    <path d="M380 108 C510 108 539 13 636 67 S769 198 853 80 S1003 -15 1110 6"/>
+    <path d="M380 113.1 C510 113.2 539 20 636 71.2 S769 193.4 853 83.6 S1003 -9.7 1110 9.9"/>
+    <path d="M380 118.2 C510 118.5 539 27.1 636 75.5 S769 188.9 853 87.1 S1003 -4.3 1110 13.8"/>
+    <path d="M380 123.3 C510 123.7 539 34.1 636 79.7 S769 184.3 853 90.7 S1003 1 1110 17.7"/>
+    <path d="M380 128.4 C510 129 539 41.2 636 84 S769 179.7 853 94.3 S1003 6.3 1110 21.6"/>
+    <path d="M380 133.5 C510 134.2 539 48.2 636 88.2 S769 175.1 853 97.9 S1003 11.7 1110 25.5"/>
+    <path d="M380 138.6 C510 139.4 539 55.3 636 92.4 S769 170.6 853 101.4 S1003 17 1110 29.4"/>
+    <path d="M380 143.7 C510 144.7 539 62.3 636 96.7 S769 166 853 105 S1003 22.3 1110 33.3"/>
+    <path d="M380 148.8 C510 149.9 539 69.4 636 100.9 S769 161.4 853 108.6 S1003 27.7 1110 37.2"/>
+    <path d="M380 153.9 C510 155.1 539 76.4 636 105.1 S769 156.9 853 112.1 S1003 33 1110 41.1"/>
+    <path d="M380 159 C510 160.4 539 83.5 636 109.4 S769 152.3 853 115.7 S1003 38.3 1110 45"/>
+    <path d="M380 164 C510 165.6 539 90.5 636 113.6 S769 147.7 853 119.3 S1003 43.7 1110 49"/>
+    <path d="M380 169.1 C510 170.9 539 97.6 636 117.9 S769 143.1 853 122.9 S1003 49 1110 52.9"/>
+    <path d="M380 174.2 C510 176.1 539 104.6 636 122.1 S769 138.6 853 126.4 S1003 54.3 1110 56.8"/>
+    <path d="M380 179.3 C510 181.3 539 111.7 636 126.3 S769 134 853 130 S1003 59.7 1110 60.7"/>
+    <path d="M380 184.4 C510 186.6 539 118.7 636 130.6 S769 129.4 853 133.6 S1003 65 1110 64.6"/>
+    <path d="M380 189.5 C510 191.8 539 125.8 636 134.8 S769 124.9 853 137.1 S1003 70.3 1110 68.5"/>
+    <path d="M380 194.6 C510 197 539 132.8 636 139 S769 120.3 853 140.7 S1003 75.7 1110 72.4"/>
+    <path d="M380 199.7 C510 202.3 539 139.9 636 143.3 S769 115.7 853 144.3 S1003 81 1110 76.3"/>
+    <path d="M380 204.8 C510 207.5 539 146.9 636 147.5 S769 111.1 853 147.9 S1003 86.3 1110 80.2"/>
+    <path d="M380 209.9 C510 212.8 539 154 636 151.8 S769 106.6 853 151.4 S1003 91.7 1110 84.1"/>
+    <path d="M380 215 C510 218 539 161 636 156 S769 102 853 155 S1003 97 1110 88"/>
+    </g>
+    <path d="M475 168 C625 174 680 16 782 53 S930 188 1098 79" stroke="url(#trace)" fill="none" stroke-width="2.5"/>
+    <g transform="translate(782 53)">
+      <circle r="17" fill="#ffd18a" opacity=".12"/>
+      <circle r="9" fill="#ffcf81" stroke="#0b2638" stroke-width="3"/>
+    </g>
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <text x="43" y="103" font-size="72" font-weight="700" letter-spacing="-2.4" fill="#ffffff">Sukumar Elley</text>
+      <text x="46" y="155" font-size="27" font-weight="500" fill="#96f1e0">Data engineering · Machine learning</text>
+    </g>
+  </g>
+</svg>

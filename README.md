@@ -36,11 +36,13 @@ Python connects my analysis and machine learning work. I use FastAPI to make mod
 
 ## A year in 221 lights
 
-<img src="./express/windows.svg" width="100%" alt="A metro passes four neighbourhoods with 29 lit windows for May, 35 for September, 145 for October and 12 for December.">
+<a href="https://sukumar-elley.github.io/Sukumar-Elley/metro/#ride"><img src="./docs/metro/city.svg" width="100%" alt="Start the train with the moon and explore my contributions by year. The 2026 skyline shows May 29, September 35, October 145 and December 12."></a>
 
-Each amber window represents one of my GitHub contributions from **3 January 2026 to 2 January 2027**. The four neighbourhoods are the months I contributed. That’s where the train gets its number, **SE-221**.
+**[Click the moon](https://sukumar-elley.github.io/Sukumar-Elley/metro/#ride)** to start the train. Each stop shows a different year. Click the moon again to pause or resume, or pick a year to see its monthly totals.
 
-[Explore the rolling 365-day chart](https://sukumar-elley.github.io/Sukumar-Elley/) · [See the original data](https://github.com/Sukumar-Elley/Sukumar-Elley/blob/9fed312a7fbed0095702c025d143bd415b778c2f/docs/contributions.json)
+Each amber window marks one GitHub contribution. The **221** windows in this 2026 skyline gave the train its number, **SE-221**.
+
+[Explore the rolling 365-day chart](https://sukumar-elley.github.io/Sukumar-Elley/) · [See the original data](https://github.com/Sukumar-Elley/Sukumar-Elley/blob/44611498a70409bdbc8619e9ca3f468370cf1d0d/docs/contributions.json)
 
 <details>
 <summary><strong>Open the arcade</strong> · Recent activity, LeetCode, trophies and the contribution snake</summary>

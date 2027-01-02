@@ -12,7 +12,7 @@ const archive = [
    revision: '44611498a70409bdbc8619e9ca3f468370cf1d0d'}
 ];
 const fallback = [
-  {date:'2027-01-01', count:0}, {date:'2027-01-02', count:6}
+  {date:'2027-01-01', count:0}, {date:'2027-01-02', count:7}
 ];
 const monthNames = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const get = id => document.getElementById(id);
@@ -34,7 +34,7 @@ function calendarYears(rows) {
     const m = Number(date.slice(5,7)) - 1;
     if (!years.has(year)) {
       years.set(year, {year, first:date, last:date, months:Array(12).fill(null),
-        revision:rows === fallback ? '2a6fcf8fad06d1a58c1cba7289d212f1a61c8a4e' : 'main'});
+        revision:rows === fallback ? 'c24cca93d97995d4ccf4431fc5cd4ba92ae54e8d' : 'main'});
     }
     const record = years.get(year);
     record.months[m] = (record.months[m] || 0) + daily.get(date);
@@ -194,7 +194,9 @@ function player(city, years) {
 
   function tick(now) {
     if (!running) return;
-    if (previous) position = Math.min(last, position + Math.min(120,now-previous)/tripTime);
+    // Keep playback tied to elapsed time on low-refresh displays.
+    // visibilitychange resets the timestamp while the tab is hidden.
+    if (previous) position = Math.min(last, position + Math.max(0,now-previous)/tripTime);
     previous = now;
     render();
     if (position >= last) { running = false; controls(); }

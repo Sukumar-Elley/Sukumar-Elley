@@ -1,311 +1,76 @@
-<h1 align="center">Hi 👋, I'm Sukumar Elley</h1>
-
-<h3 align="center">
-  Aspiring Data Analyst • ML Enthusiast • DSA Learner
-</h3>
+<img src="./express/platform.svg" width="100%" alt="Sukumar Elley · Data science, machine learning and algorithms · Hyderabad at 23:59">
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=700&color=00BFFF&center=true&vCenter=true&width=700&lines=Turning+Data+Into+Insights;Data+Analytics+%7C+Business+Intelligence;Python+%7C+Java+%7C+Machine+Learning;Power+BI+%7C+SQL+%7C+Data+Visualization;Learning+DSA+%26+Advanced+Machine+Learning" alt="Typing SVG" />
+  <a href="./assets/Sukumar-Elley-Resume.pdf"><img src="./express/resume.svg" width="24%" alt="Résumé (PDF)"></a>
+  <a href="https://www.linkedin.com/in/sukumar-elley/"><img src="./express/linkedin.svg" width="24%" alt="LinkedIn"></a>
+  <a href="mailto:sukumarelley13431@gmail.com"><img src="./express/mail.svg" width="24%" alt="Email"></a>
+  <a href="https://leetcode.com/u/sukumar456/"><img src="./express/leetcode.svg" width="24%" alt="LeetCode"></a>
 </p>
 
----
+I’m **Sukumar**, a computer science student at MLR Institute of Technology in Hyderabad. I work with Python, SQL and Java. I like chasing down the one detail that makes a model look a little too good.
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Sukumar-Elley&label=Profile%20Views&color=00BFFF&style=flat-square" alt="Profile Views" />
-</p>
+Three of my projects inspired a game you can play right here on GitHub. **Tap the ticket** and follow Pixel, the station cat.
 
-<img align="right" alt="Coding" width="420" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+<a href="./express/ride.md"><img src="./express/ticket.svg" width="100%" alt="Play The 23:59 Local, a one-minute railway mystery on GitHub"></a>
 
-### 👨‍💻 About Me
-
-- 🔭 Currently working on **Data Science and Business Analytics**
-  
-- 🌱 Currently learning **Advanced Data Science and Machine Learning**
-  
-- 📊 Interested in **Data Analytics, Business Intelligence & ML**
-  
-- 💬 Ask me about **Python, Data Science, Business Intelligence & SQL**
-  
-- 📫 Reach me at **sukumarelley13431@gmail.com**
-  
-- ⚡ Fun fact: **I love turning data into stories**
-  
-- 🎯 Goal: **Build data-driven solutions that create real-world impact**
-
-<br clear="right"/>
-
----
-
-## 🌐 Connect With Me
+## Behind the game
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/sukumar-elley/" target="_blank">
-    <img src="./assets/linkedin-connect.svg" width="200" alt="Connect with me on LinkedIn"/>
-<a>
-  
-<a href="https://instagram.com/stanlee_13431/" target="_blank">
-    <img src="./assets/instagram-follow.svg" width="200" alt="Instagram"/>
-  </a>
-
-<a href="https://github.com/Sukumar-Elley" target="_blank">
-    <img src="./assets/github-follow.svg" width="200" alt="GitHub"/>
-  </a>
-
-<a href="mailto:sukumarelley13431@gmail.com">
-    <img src="./assets/email-contact.svg" width="200" alt="Email"/>
-  </a>
-
- <a href="https://x.com/SElley49196" target="_blank">
-    <img src="./assets/twitter-follow.svg" width="200" alt="X"/>
-  </a>
-
- <a href="https://leetcode.com/u/sukumar456/" target="_blank">
-    <img src="./assets/leetcode-practice.svg" width="200" alt="LeetCode"/>
-  </a>
-
-<a href="./assets/Sukumar-Elley-Resume.pdf" target="_blank">
-    <img
-      src="./assets/resume-drive.svg"
-      width="200"
-      alt="View Resume"
-    />
-  </a>
-
+  <a href="https://github.com/Sukumar-Elley/Data-Leakage-Detection-System"><img width="32%" src="./express/platform-1.svg" alt="01 · LeakShield"></a>
+  <a href="https://github.com/Sukumar-Elley/intelliops"><img width="32%" src="./express/platform-2.svg" alt="02 · IntelliOps"></a>
+  <a href="https://github.com/Sukumar-Elley/Leetcode-Solutions"><img width="32%" src="./express/platform-3.svg" alt="03 · Algorithms"></a>
 </p>
 
----
+1. **A prediction from the future.** [LeakShield’s detectors](https://github.com/Sukumar-Elley/Data-Leakage-Detection-System/tree/main/backend/app/detectors) look for duplicate records, suspicious features and information that arrives too late to use in a prediction.
+2. **A frozen ticket gate.** In [IntelliOps](https://github.com/Sukumar-Elley/intelliops/blob/main/apps/ai-service/app/agent/triage_agent.py), I use simulated logs and metrics to trace a service outage back to a slow database query.
+3. **A shortcut across the tracks.** My [Jump Game IV solution](https://github.com/Sukumar-Elley/Leetcode-Solutions/blob/main/1345-jump-game-iv/1345-jump-game-iv.py) uses breadth-first search to find the fewest jumps between positions.
 
-## 🧠 LeetCode Problem Solving
+<details>
+<summary><strong>Open my toolkit map</strong> · Analytics, machine learning and backend development</summary>
 
-> *Consistently practicing algorithms and data structures through coding challenges.*
+<img src="./express/skills.svg" width="100%" alt="Analytics line — SQL, Python, pandas, Excel, Power BI. ML line — NumPy, Python, scikit-learn, PyTorch, FastAPI, Docker. Backend line — Java, Spring Boot, PostgreSQL, FastAPI, Git.">
 
-<p align="center">
-  <a href="https://leetcode.com/u/sukumar456/" target="_blank">
-    <img
-      src="https://leetcard.jacoblin.cool/sukumar456?theme=dark&font=Karma&border=0&radius=18"
-      alt="Sukumar456 LeetCode Statistics"
-      width="75%"
-    />
-  </a>
-</p>
+Python connects my analysis and machine learning work. I use FastAPI to make model checks available to other applications.
 
-<p align="center">
-  <a href="https://leetcode.com/u/sukumar456/" target="_blank"><img src="assets/leetcode-buttons.svg" width="640" alt="LeetCode · Visit Profile · Problems Solved · Live Tracker"></a>
-</p>
+</details>
 
----
+## A year in 221 lights
 
-## 🛠️ Tech Stack
+<img src="./express/windows.svg" width="100%" alt="A metro passes four neighbourhoods with 29 lit windows for May, 35 for September, 145 for October and 12 for December.">
 
-### 💻 Programming Languages
+Each amber window represents one of my GitHub contributions from **3 January 2026 to 2 January 2027**. The four neighbourhoods are the months I contributed. That’s where the train gets its number, **SE-221**.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,javascript,python,r,scala" />
-</p>
+[Explore the rolling 365-day chart](https://sukumar-elley.github.io/Sukumar-Elley/) · [See the original data](https://github.com/Sukumar-Elley/Sukumar-Elley/blob/9fed312a7fbed0095702c025d143bd415b778c2f/docs/contributions.json)
 
-### 📊 Data Science & Machine Learning
+<details>
+<summary><strong>Open the arcade</strong> · Recent activity, LeetCode, trophies and the contribution snake</summary>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=anaconda,pytorch,tensorflow,scikitlearn,keras" />
-</p>
+[LeetCode profile](https://leetcode.com/u/sukumar456/) · [Python and Java solutions](https://github.com/Sukumar-Elley/Leetcode-Solutions) · [Sudoku solver](https://github.com/Sukumar-Elley/Leetcode-Solutions/blob/main/0037-sudoku-solver/0037-sudoku-solver.java)
 
-### 🌐 Web Development
+<img src="./assets/contribution-graph.svg" width="100%" alt="My most recent 30 days of contributions">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=css,flask,flutter,nodejs,react,tailwind" />
-</p>
+<img src="./profile/trophy.svg" width="100%" alt="GitHub trophies">
 
-### 🗄️ Databases & Cloud
+<img src="https://raw.githubusercontent.com/Sukumar-Elley/Sukumar-Elley/output/snake.svg" width="100%" alt="An animated snake collects squares on my contribution calendar">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,postgresql,aws,googlecloud" />
-</p>
+</details>
 
-### ⚙️ Tools & DevOps
+<details>
+<summary><strong>More from my desk</strong> · Analytics, NLP and career guidance</summary>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,kafka,vercel,vscode" />
-</p>
+- **Diwali sales** · Exploring how buying patterns vary across customer groups and product categories with pandas and Seaborn.
+- **Social media sentiment** · Using natural language processing to study how people express opinions in posts.
+- **Gamified career guidance** · Exploring how recommendations can help students choose what to learn next.
 
----
+I’m also working on data visualization with SQL, Excel and Power BI. [Send me an email](mailto:sukumarelley13431@gmail.com) if you’d like to talk about a project.
 
-## AI / ML EXPERTISE
-
-| Domain | Proficiency | Details |
-|---|---|---|
-| Machine Learning | Advanced | Supervised learning, unsupervised learning, feature engineering, model evaluation and optimization |
-| Deep Learning | Intermediate–Advanced | Neural networks, CNNs, sequence models, representation learning and model training |
-| Natural Language Processing | Intermediate | Text preprocessing, embeddings, classification, semantic analysis and LLM-oriented workflows |
-| Computer Vision | Intermediate | Image classification, feature extraction, object detection and visual intelligence |
-| Generative AI | Intermediate | LLM applications, prompt engineering, retrieval workflows and AI-powered developer systems |
-| Data Analytics | Advanced | SQL, exploratory analysis, statistical reasoning, dashboards and business-oriented insights |
-| Data Engineering | Intermediate | Data pipelines, transformation, validation, storage and analytical workflows |
-| MLOps | Intermediate | Experiment tracking, model packaging, deployment concepts, monitoring and reproducibility |
-| Recommendation Systems | Intermediate | User-item modeling, similarity methods, ranking concepts and personalization |
-| Anomaly Detection | Intermediate | Statistical methods, unsupervised learning and ML-based anomaly identification |
-| Model Optimization | Intermediate | Hyperparameter tuning, regularization, feature selection and performance evaluation |
-| AI Systems | Intermediate–Advanced | End-to-end architecture connecting models, APIs, applications, data and infrastructure |
-
----
-
-## Signals 
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Sukumar-Elley/Sukumar-Elley/main/assets/signals.svg"
-    alt="Sukumar Elley GitHub Signals"
-    width="100%"
-  />
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Sukumar-Elley&theme=dark&hide_border=false&include_all_commits=true&count_private=true"
-    width="75%"
-    alt="Sukumar Elley GitHub overview statistics"
-  />
-</p>
+</details>
 
 ---
 
 <p align="center">
-  <img
-    src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Sukumar-Elley&show_icons=true&theme=dark&hide_border=false&count_private=true&include_all_commits=true" width="75%"
-    alt="Sukumar Elley GitHub overview statistics"
-  />
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <a href="https://streak-stats.demolab.com/" target="_blank">
-    <img
-      src="https://streak-stats.demolab.com/?user=Sukumar-Elley&theme=dark&hide_border=false&mode=daily"
-      width="75%"
-      alt="Sukumar Elley GitHub contribution streak"
-    />
-  </a>
+  <a href="https://github.com/Sukumar-Elley/Sukumar-Elley/blob/9fed312a7fbed0095702c025d143bd415b778c2f/README.md">Classic profile</a> ·
+  <a href="https://github.com/Sukumar-Elley?tab=repositories">Repositories</a> ·
+  <a href="https://instagram.com/stanlee_13431/">Instagram</a> ·
+  <a href="https://x.com/SElley49196">X</a>
 </p>
-
----
-
-## 🔥 Most Used Languages
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukumar-Elley&layout=compact&theme=dark&hide_border=false&langs_count=8"
-    width="75%"
-    alt="Sukumar Elley GitHub language statistics"
-  />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<img src="https://raw.githubusercontent.com/Sukumar-Elley/Sukumar-Elley/main/assets/contribution-graph.svg" />
-
-<p align="center">
-  <a href="https://sukumar-elley.github.io/Sukumar-Elley/">↗ Interactive 365-day contribution history</a>
-</p>
-
----
-
-<h2>🐍 Contribution Snake</h2>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Sukumar-Elley/Sukumar-Elley/output/snake.svg" alt="Snake animation" />
-</div>
-
----
-
-<h2>🏆 GitHub Trophies</h2>
-
-<p align="center">
-  <img
-  src="https://github-profile-trophy.vercel.app/?username=Sukumar-Elley&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1"
-  alt="GitHub Trophies"
-/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 Sentiment Analysis on Social Media
-
-Machine Learning and NLP project that analyzes public opinions and extracts meaningful sentiment patterns from social media data.
-
-**Tech:** Python • NLP • Machine Learning • Pandas
-
-</td>
-
-<td width="50%">
-
-### 🎮 Gamified Career Guidance System
-
-An AI-powered career guidance platform designed to provide personalized career and learning recommendations.
-
-**Tech:** Python • Machine Learning • AI • Data Analytics
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 📊 Diwali Sales Data Analysis
-
-Exploratory Data Analysis project focused on identifying customer behavior, purchasing patterns and festive sales trends.
-
-**Tech:** Python • Pandas • NumPy • Matplotlib • Seaborn
-
-</td>
-
-<td width="50%">
-
-### 📈 Data Analytics Projects
-
-A growing collection of projects focused on transforming raw datasets into actionable business insights through analytics and visualization.
-
-**Tech:** Python • SQL • Power BI • Data Visualization
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎯 Current Learning Journey
-
-```text
-Data Analytics
-      │
-      ├── Python
-      ├── SQL
-      ├── Excel
-      └── Power BI
-             │
-             ▼
-      Data Visualization
-             │
-             ▼
-      Machine Learning
-             │
-             ├── Supervised Learning
-             ├── Unsupervised Learning
-             ├── NLP
-             └── Model Evaluation
-                    │
-                    ▼
-              Advanced ML
-                    │
-                    ▼
-              Real-World AI

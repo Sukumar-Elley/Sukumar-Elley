@@ -1,0 +1,104 @@
+* {box-sizing:border-box}
+:root {
+  color-scheme:dark;
+  --muted:#a6b6d7;
+  --sky:#8ee7ee;
+  --light:#ffc45e;
+  --edge:#273453;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+body {
+  margin:0; color:#f3f7ff; font:16px/1.45 system-ui,sans-serif;
+  background:radial-gradient(ellipse at 53% 42%,#162241 0%,#080d20 62%,#070b18);
+  min-height:100vh; min-height:100svh; display:grid; place-items:center;
+}
+main {width:min(1060px,92vw);padding:clamp(20px,5vh,60px) 0}
+header,.identity,.board,.stats,.controls,footer {display:flex;align-items:center}
+header,.board,footer {justify-content:space-between;gap:16px}
+header {margin-bottom:clamp(20px,3.7vh,40px)}
+.identity {gap:12px}
+h1 {margin:0;font-size:clamp(16px,2vw,21px);letter-spacing:-.03em;line-height:1.3}
+h1 span {display:block;text-transform:uppercase;font:12px/1.55 var(--mono);color:var(--muted);letter-spacing:.1em}
+a {text-decoration:none;color:var(--muted)}
+a:hover {color:white;text-decoration:underline;text-underline-offset:4px}
+.profile {font-size:14px;font-weight:550}
+.profile span {color:var(--sky)}
+#player {background:#0b1029;border:1px solid var(--edge);border-radius:19px;overflow:hidden;box-shadow:0 28px 72px #0003}
+.board {padding:clamp(16px,2.75vw,32px);background:linear-gradient(120deg,#121c39,#0e1631);border-bottom:1px solid var(--edge)}
+.stats {gap:clamp(14px,2.6vw,32px);font-variant-numeric:tabular-nums}
+#year {font:700 clamp(38px,6.5vw,78px)/1 var(--mono);letter-spacing:-.07em}
+.count {display:flex;align-items:baseline;gap:.5em;border-left:1px solid #36466c;padding-left:clamp(14px,2.6vw,32px);color:#cbd6eb;font-size:clamp(14px,1.9vw,21px)}
+#total {font:700 clamp(28px,4.1vw,52px)/1.05 var(--mono);color:var(--light);letter-spacing:-.055em}
+#legend {margin:0;color:#cbd6eb;font:14px var(--mono)}
+#legend:before {content:"";display:inline-block;margin-right:10px;width:8px;height:10px;background:#ffc65e;box-shadow:0 0 10px #ffb84077,inset 0 2px #ffe6a5}
+.panorama {aspect-ratio:1200/321;position:relative;overflow:hidden;background:#090f2a}
+#scene svg,#scene img {display:block;width:100%;height:auto}
+#scene .lamp {transition:fill .25s}
+#scene .caption,#scene #playSign {display:none}
+#scene .cloud,#scene .twinkle {animation-play-state:paused}
+.playing #scene .cloud,.playing #scene .twinkle {animation-play-state:running}
+button {background:none;color:inherit;font:inherit;cursor:pointer;border:none;padding:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:disabled {cursor:wait}
+a:focus-visible,button:focus-visible {outline:3px solid var(--sky);outline-offset:4px;border-radius:6px}
+#moon {
+  position:absolute;left:87.916667%;top:24.299%;transform:translate(-50%,-50%);
+  width:max(46px,8.4%);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;
+}
+#moon svg {width:min(58.2px,5.06vw);fill:#282449;stroke:#282449;stroke-width:3;stroke-linejoin:round;overflow:visible;transition:transform .25s}
+#moon:hover svg {transform:scale(1.13)}
+#moon:after {content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #ffe7a9;animation:beacon 2.8s ease-out infinite}
+.playing #moon:after {animation:none;opacity:0}
+#moon:hover:after {opacity:.95;animation:none}
+#moon:focus-visible {outline-color:#fff3bd;outline-offset:-3px;border-radius:50%}
+.playing .play,.again,.pause,.ended .play {display:none}
+.playing .pause,.ended .again {display:inline}
+#months {margin:0;list-style:none;padding:0;background:#0b1029;display:grid;grid-template-columns:repeat(var(--cols,4),1fr);min-height:clamp(60px,7vw,90px);align-items:center}
+#months li {display:flex;align-items:center;justify-content:center;gap:.6em;color:#bdc9e3;font:clamp(15px,2.4vw,29px)/1.2 var(--mono);letter-spacing:.04em;margin:12px 0;border-left:1px solid #3b4a67}
+#months li:first-child {border-left:0}
+#months b {color:var(--light);font-size:1.35em;letter-spacing:-.04em}
+.controls {gap:clamp(20px,4vw,48px);background:#101a34;padding:22px clamp(20px,2.9vw,36px);border-top:1px solid var(--edge)}
+#toggle,#restart {border-radius:10px;height:46px;display:flex;align-items:center;justify-content:center;gap:8px}
+#toggle {background:var(--sky);color:#0c1930;width:120px;font-weight:700;flex-shrink:0}
+#toggle:hover {background:#c1f7f9}
+#restart {border:1px solid #3d4e73;width:46px;color:#d1dff7;flex-shrink:0}
+#restart:hover {background:#253453}
+#toggle svg {fill:currentColor}
+#line {position:relative;flex:1}
+.rail {height:3px;left:28px;right:28px;top:13px;position:absolute;background:#344264}
+#progress {height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--sky)}
+#stops {position:relative;display:flex;justify-content:space-between;gap:2px}
+#stops button {display:grid;justify-items:center;align-content:start;gap:10px;width:56px;padding-top:7px;color:var(--muted);font:600 16px/1.25 var(--mono);height:56px}
+#stops button:before {content:"";width:11px;height:11px;border-radius:100%;background:#101a34;border:2px solid #657798}
+#stops button.past:before {background:var(--sky);border-color:var(--sky)}
+#stops button[aria-pressed=true] {color:var(--light)}
+#stops button[aria-pressed=true]:before {background:var(--light);border-color:var(--light);box-shadow:0 0 0 4px #493c35,0 0 12px #ffcb5144}
+#stops button:hover {color:white}
+footer {margin-top:18px;font-size:14px;color:var(--muted);line-height:1.5}
+footer a {color:var(--sky);text-align:right}
+@media(max-width:740px) {
+  main {width:94vw}
+  .identity {gap:7px}
+  .identity svg {width:31px}
+  h1 span {font-size:10px}
+  .profile {font-size:12px}
+  .board {align-items:start;gap:10px;flex-direction:column}
+  #legend {font-size:12px}
+  #year {font-size:clamp(40px,10vw,58px)}
+  .count {gap:.3em;font-size:14px}
+  .panorama {aspect-ratio:1200/321}
+  #moon svg {width:5.16vw}
+  #months li {flex-direction:column;font-size:13px;gap:3px;margin:10px 0}
+  #months b {font-size:20px}
+  .controls {display:grid;grid-template-columns:1fr 46px;padding:14px;gap:12px}
+  #line {grid-row:1;grid-column:1/-1}
+  #stops button {font-size:15px;height:48px}
+  #toggle {width:100%}
+  footer {flex-direction:column;gap:5px;text-align:center;font-size:13px}
+}
+@media(max-width:380px) {
+  .count {flex-direction:column;gap:0;font-size:12px}
+  .profile {max-width:84px;text-align:right}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {transition:none!important;animation:none!important}
+}

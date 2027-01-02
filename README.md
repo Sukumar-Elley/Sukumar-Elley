@@ -1,55 +1,76 @@
-<p>
-<a href="./landscape/README.md">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./landscape/phone-dusk.svg">
-    <source media="(max-width: 600px)" srcset="./landscape/phone-dawn.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./landscape/dusk.svg">
-    <img src="./landscape/dawn.svg" width="100%" alt="Sukumar Elley · Data science and machine learning · Hyderabad, India. See how I plotted the mountain range from my GitHub activity.">
-  </picture>
-</a>
-</p>
+<img src="./express/platform.svg" width="100%" alt="Sukumar Elley · Data science, machine learning and algorithms · Hyderabad at 23:59">
 
 <p align="center">
-  <strong><a href="./assets/Sukumar-Elley-Resume.pdf">Résumé</a></strong> ·
-  <strong><a href="https://www.linkedin.com/in/sukumar-elley/">LinkedIn</a></strong> ·
-  <strong><a href="mailto:sukumarelley13431@gmail.com">Email</a></strong> ·
-  <strong><a href="https://leetcode.com/u/sukumar456/">LeetCode</a></strong>
+  <a href="./assets/Sukumar-Elley-Resume.pdf"><img src="./express/resume.svg" width="24%" alt="Résumé (PDF)"></a>
+  <a href="https://www.linkedin.com/in/sukumar-elley/"><img src="./express/linkedin.svg" width="24%" alt="LinkedIn"></a>
+  <a href="mailto:sukumarelley13431@gmail.com"><img src="./express/mail.svg" width="24%" alt="Email"></a>
+  <a href="https://leetcode.com/u/sukumar456/"><img src="./express/leetcode.svg" width="24%" alt="LeetCode"></a>
 </p>
 
-I study computer science at **MLR Institute of Technology**, where I specialize in data science. During my internships, I built anomaly detection models at **Interns Elite** and worked on Python APIs at **BlueStock FinTech**.
+I’m **Sukumar**, a computer science student at MLR Institute of Technology in Hyderabad. I work with Python, SQL and Java. I like chasing down the one detail that makes a model look a little too good.
 
-## Selected work
+Three of my projects inspired a game you can play right here on GitHub. **Tap the ticket** and follow Pixel, the station cat.
 
-<a href="https://github.com/Sukumar-Elley/Data-Leakage-Detection-System"><img src="./landscape/leakshield.svg" width="100%" alt="LeakShield · ML evaluation. In this example, record 42 appears in both training and test data. Open the repository."></a>
+<a href="./express/ride.md"><img src="./express/ticket.svg" width="100%" alt="Play The 23:59 Local, a one-minute railway mystery on GitHub"></a>
 
-Record **42** appears on both sides of the split. A model could memorize the answer and still get credit on the test. I built **LeakShield** with FastAPI and React to flag overlaps like this and catch preprocessing mistakes.
-
-[Duplicate check](https://github.com/Sukumar-Elley/Data-Leakage-Detection-System/blob/ae58fdd6b7de701fe6600741e29f772193d03158/backend/app/detectors/train_test_contamination.py#L136-L165) &nbsp;·&nbsp; [Pipeline auditor](https://github.com/Sukumar-Elley/Data-Leakage-Detection-System/blob/ae58fdd6b7de701fe6600741e29f772193d03158/backend/app/detectors/ml_pipeline_auditor.py#L162-L191)
-
-<a href="https://github.com/Sukumar-Elley/intelliops"><img src="./landscape/intelliops.svg" width="100%" alt="IntelliOps · Incident triage. Simulated database pool with all 20 connections busy and 14 requests waiting. Open the repository."></a>
-
-In my **IntelliOps** simulation, a slow SQL query ties up all **20 database connections**, leaving 14 requests waiting. The triage agent traces the slowdown to a deployment and recommends a rollback that requires human approval.
-
-[Simulated logs](https://github.com/Sukumar-Elley/intelliops/blob/499534f25cb5d82f3e578c84eb61938be660cb61/apps/ai-service/app/agent/tools.py#L76-L115) &nbsp;·&nbsp; [Triage logic](https://github.com/Sukumar-Elley/intelliops/blob/499534f25cb5d82f3e578c84eb61938be660cb61/apps/ai-service/app/agent/triage_agent.py#L16-L63)
-
-<a href="https://github.com/Sukumar-Elley/Leetcode-Solutions/blob/a4759f8ac7b5041db824e4a0ec28bb15d6344c43/1345-jump-game-iv/1345-jump-game-iv.py"><img src="./landscape/jumps.svg" width="100%" alt="Jump Game IV · Algorithms. For the array 7, 2, 9, 3, 7, 9, 1, jump to the second 7 and move right twice. Open my Python solution."></a>
-
-In **Jump Game IV**, matching numbers act as shortcuts. The fastest route here takes **three moves**. Jump to the second 7, then step right twice. My Python breadth-first search [clears each group of matching positions](https://github.com/Sukumar-Elley/Leetcode-Solutions/blob/a4759f8ac7b5041db824e4a0ec28bb15d6344c43/1345-jump-game-iv/1345-jump-game-iv.py#L30-L38) so the search only scans it once.
-
-[All solutions](https://github.com/Sukumar-Elley/Leetcode-Solutions) &nbsp;·&nbsp; [Java Sudoku solver](https://github.com/Sukumar-Elley/Leetcode-Solutions/blob/a4759f8ac7b5041db824e4a0ec28bb15d6344c43/0037-sudoku-solver/0037-sudoku-solver.java)
-
-<a name="a-year-in-221-lights"></a>
-
-## Behind the cover
-
-I drew the mountains from **221 GitHub contributions**. Each ridge shows the same daily counts, smoothed a little differently. [See the Python behind the cover](./landscape/README.md) or [explore my activity by date](https://sukumar-elley.github.io/Sukumar-Elley/).
-
-The cat on the ridge is **Pixel**. His train, **SE-221**, leaves in three minutes. Can you solve three puzzles and get him on board?
-
-<a href="./express/ride.md"><img src="./express/ticket.svg" width="100%" alt="Play The 23:59 Local, a one-minute railway mystery on GitHub. The train number SE-221 comes from those 221 contributions."></a>
+## Behind the game
 
 <p align="center">
-  <a href="https://github.com/Sukumar-Elley?tab=repositories">All repositories</a> ·
-  <a href="https://github.com/Sukumar-Elley/Sukumar-Elley/blob/1b16d5224692267832635009871c6a9abb006a3a/README.md">Metro edition</a> ·
-  <a href="mailto:sukumarelley13431@gmail.com">Get in touch</a>
+  <a href="https://github.com/Sukumar-Elley/Data-Leakage-Detection-System"><img width="32%" src="./express/platform-1.svg" alt="01 · LeakShield"></a>
+  <a href="https://github.com/Sukumar-Elley/intelliops"><img width="32%" src="./express/platform-2.svg" alt="02 · IntelliOps"></a>
+  <a href="https://github.com/Sukumar-Elley/Leetcode-Solutions"><img width="32%" src="./express/platform-3.svg" alt="03 · Algorithms"></a>
+</p>
+
+1. **A prediction from the future.** [LeakShield’s detectors](https://github.com/Sukumar-Elley/Data-Leakage-Detection-System/tree/main/backend/app/detectors) look for duplicate records, suspicious features and information that arrives too late to use in a prediction.
+2. **A frozen ticket gate.** In [IntelliOps](https://github.com/Sukumar-Elley/intelliops/blob/main/apps/ai-service/app/agent/triage_agent.py), I use simulated logs and metrics to trace a service outage back to a slow database query.
+3. **A shortcut across the tracks.** My [Jump Game IV solution](https://github.com/Sukumar-Elley/Leetcode-Solutions/blob/main/1345-jump-game-iv/1345-jump-game-iv.py) uses breadth-first search to find the fewest jumps between positions.
+
+<details>
+<summary><strong>Open my toolkit map</strong> · Analytics, machine learning and backend development</summary>
+
+<img src="./express/skills.svg" width="100%" alt="Analytics line — SQL, Python, pandas, Excel, Power BI. ML line — NumPy, Python, scikit-learn, PyTorch, FastAPI, Docker. Backend line — Java, Spring Boot, PostgreSQL, FastAPI, Git.">
+
+Python connects my analysis and machine learning work. I use FastAPI to make model checks available to other applications.
+
+</details>
+
+## A year in 221 lights
+
+<img src="./express/windows.svg" width="100%" alt="A metro passes four neighbourhoods with 29 lit windows for May, 35 for September, 145 for October and 12 for December.">
+
+Each amber window represents one of my GitHub contributions from **3 January 2026 to 2 January 2027**. The four neighbourhoods are the months I contributed. That’s where the train gets its number, **SE-221**.
+
+[Explore the rolling 365-day chart](https://sukumar-elley.github.io/Sukumar-Elley/) · [See the original data](https://github.com/Sukumar-Elley/Sukumar-Elley/blob/9fed312a7fbed0095702c025d143bd415b778c2f/docs/contributions.json)
+
+<details>
+<summary><strong>Open the arcade</strong> · Recent activity, LeetCode, trophies and the contribution snake</summary>
+
+[LeetCode profile](https://leetcode.com/u/sukumar456/) · [Python and Java solutions](https://github.com/Sukumar-Elley/Leetcode-Solutions) · [Sudoku solver](https://github.com/Sukumar-Elley/Leetcode-Solutions/blob/main/0037-sudoku-solver/0037-sudoku-solver.java)
+
+<img src="./assets/contribution-graph.svg" width="100%" alt="My most recent 30 days of contributions">
+
+<img src="./profile/trophy.svg" width="100%" alt="GitHub trophies">
+
+<img src="https://raw.githubusercontent.com/Sukumar-Elley/Sukumar-Elley/output/snake.svg" width="100%" alt="An animated snake collects squares on my contribution calendar">
+
+</details>
+
+<details>
+<summary><strong>More from my desk</strong> · Analytics, NLP and career guidance</summary>
+
+- **Diwali sales** · Exploring how buying patterns vary across customer groups and product categories with pandas and Seaborn.
+- **Social media sentiment** · Using natural language processing to study how people express opinions in posts.
+- **Gamified career guidance** · Exploring how recommendations can help students choose what to learn next.
+
+I’m also working on data visualization with SQL, Excel and Power BI. [Send me an email](mailto:sukumarelley13431@gmail.com) if you’d like to talk about a project.
+
+</details>
+
+---
+
+<p align="center">
+  <a href="https://github.com/Sukumar-Elley/Sukumar-Elley/blob/9fed312a7fbed0095702c025d143bd415b778c2f/README.md">Classic profile</a> ·
+  <a href="https://github.com/Sukumar-Elley?tab=repositories">Repositories</a> ·
+  <a href="https://instagram.com/stanlee_13431/">Instagram</a> ·
+  <a href="https://x.com/SElley49196">X</a>
 </p>
